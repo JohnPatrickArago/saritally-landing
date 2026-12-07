@@ -1,10 +1,16 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #0f1712;
-  --muted: #5f6b64;
-  --accent: #059669;
+@theme {
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #15181a;
+  --color-body: #545b60;
+  --color-faint: #646b70;
+  --color-line: #e6e8e6;
+  --color-wash: #f4f5f2;
+  --color-leaf: #0d6b47;
+  --color-leaf-dark: #0a5538;
+  --color-leaf-wash: #e7f2ec;
+  --color-utang: #b8460b;
 }
 
 html {
@@ -12,16 +18,125 @@ html {
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  overflow-x: hidden;
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-muted: var(--muted);
-  --color-accent: var(--accent);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+::selection {
+  background: rgb(13 107 71 / 0.18);
+  color: #15181a;
+}
+
+:focus-visible {
+  outline: 2px solid #0d6b47;
+  outline-offset: 2px;
+}
+
+/* Thin scrollbars that belong to the page */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c9cdc9 transparent;
+}
+
+/* Fields show focus on their own container */
+input:focus-visible {
+  outline: none;
+}
+
+input {
+  caret-color: #0d6b47;
+  accent-color: #0d6b47;
+}
+
+/* Every peso amount lines up */
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Motion ---------- */
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  interpolate-size: allow-keywords;
+}
+
+/* Hero entrance */
+@keyframes settle {
+  from {
+    opacity: 0.15;
+    transform: translateY(16px);
+  }
+}
+.settle {
+  animation: settle 800ms var(--ease-out) both;
+  animation-delay: var(--d, 0ms);
+}
+
+/* New rows slide in at the top of a list */
+@keyframes row-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+.row-in {
+  animation: row-in 420ms var(--ease-out);
+}
+
+/* The old sign gets struck through, once */
+@keyframes strike {
+  from { transform: scaleX(0); }
+}
+.strike {
+  transform-origin: left;
+  animation: strike 700ms var(--ease-out) 500ms both;
+}
+
+/* FAQ answers slide open */
+details::details-content {
+  block-size: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    block-size 320ms var(--ease-out),
+    opacity 240ms ease,
+    content-visibility 320ms allow-discrete;
+}
+details[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+/* ---------- Mobile menu ---------- */
+.menu-panel {
+  transition:
+    opacity 200ms ease,
+    transform 360ms var(--ease-out);
+}
+.menu-panel[data-open="false"] {
+  opacity: 0;
+  transform: translateY(-8px);
+  pointer-events: none;
+}
+
+@keyframes fade {
+  from { opacity: 0.25; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .strike {
+    animation: none;
+  }
+  .settle,
+  .row-in {
+    animation-name: fade;
+    animation-duration: 250ms;
+  }
+  .menu-panel,
+  .menu-panel[data-open="false"] {
+    transform: none;
+  }
 }

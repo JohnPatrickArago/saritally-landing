@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T12:00:00Z",
+  "title": "Design System: SariTally",
+  "extensions": {
+    "colorMeta": {
+      "leaf": {
+        "role": "primary",
+        "displayName": "Bottle Green",
+        "canonical": "#0d6b47",
+        "tonalRamp": [
+          "#04241a",
+          "#073a29",
+          "#0a5538",
+          "#0d6b47",
+          "#3a8b6b",
+          "#7fb79f",
+          "#c4e0d2",
+          "#e7f2ec"
+        ]
+      },
+      "leaf-dark": {
+        "role": "primary",
+        "displayName": "Deep Bottle Green",
+        "canonical": "#0a5538",
+        "tonalRamp": [
+          "#03190f",
+          "#062a1d",
+          "#083f2a",
+          "#0a5538",
+          "#2f7558",
+          "#6fa48c",
+          "#b5d6c6",
+          "#e3efe8"
+        ]
+      },
+      "leaf-wash": {
+        "role": "primary",
+        "displayName": "Mint Wash",
+        "canonical": "#e7f2ec",
+        "tonalRamp": [
+          "#1c3a2c",
+          "#365a48",
+          "#5a8571",
+          "#86ad9a",
+          "#b0cfbf",
+          "#d0e5da",
+          "#e7f2ec",
+          "#f5faf7"
+        ]
+      },
+      "utang": {
+        "role": "secondary",
+        "displayName": "Burnt Orange",
+        "canonical": "#b8460b",
+        "tonalRamp": [
+          "#3a1503",
+          "#5f2306",
+          "#9a3a08",
+          "#b8460b",
+          "#d06c37",
+          "#e6a07a",
+          "#f4cdb6",
+          "#fbeee5"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Counter Ink",
+        "canonical": "#15181a",
+        "tonalRamp": [
+          "#0b0d0e",
+          "#15181a",
+          "#2a2f32",
+          "#41474b",
+          "#5f666b",
+          "#868c90",
+          "#b8bcbe",
+          "#e9ebec"
+        ]
+      },
+      "body": {
+        "role": "neutral",
+        "displayName": "Slate Body",
+        "canonical": "#545b60",
+        "tonalRamp": [
+          "#1a1d1f",
+          "#2b2f32",
+          "#3e4448",
+          "#545b60",
+          "#71787d",
+          "#979da1",
+          "#c3c7c9",
+          "#eceeef"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "#646b70",
+        "tonalRamp": [
+          "#1d2022",
+          "#303437",
+          "#484e52",
+          "#646b70",
+          "#7f868a",
+          "#a2a8ab",
+          "#cacdcf",
+          "#eff0f1"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e6e8e6",
+        "tonalRamp": [
+          "#2a2c2a",
+          "#4a4d4a",
+          "#717571",
+          "#9a9e9a",
+          "#c9cdc9",
+          "#dadcda",
+          "#e6e8e6",
+          "#f4f5f4"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Shelf Wash",
+        "canonical": "#f4f5f2",
+        "tonalRamp": [
+          "#2c2e2a",
+          "#4c4f49",
+          "#74786f",
+          "#9fa399",
+          "#c7cac2",
+          "#e2e4df",
+          "#f4f5f2",
+          "#fafbf9"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#2e2e2e",
+          "#4f4f4f",
+          "#757575",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#e0e0e0",
+          "#f2f2f2",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only. 6rem desktop, 4.5rem from 640px, 2.9rem mobile (-0.035em below desktop). Balanced wrap; at most one word in green."
+      },
+      "display-close": {
+        "displayName": "Display Close",
+        "purpose": "Closing call on the green slab; 2.25rem mobile."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Every section head; 1.875rem mobile."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "Lead testimonial; 1.5rem mobile."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero subcopy; 1.125rem mobile, max 36rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "FAQ questions (17px); definition terms and table row heads at 1rem semibold."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy in Slate Body, 28 to 42rem measure."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Pricing facts on the ink band, tabular."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, footer headings, caption names; nav links at 500."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Footer legal line."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-drop",
+        "value": "0 24px 48px -20px rgba(21,24,26,0.35)",
+        "purpose": "The mobile menu sheet only; the page is otherwise flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default easing for entrances and state changes."
+      },
+      {
+        "name": "settle",
+        "value": "800ms ease-out, from opacity 0.15 and translateY(16px), staggered 0/100/180ms via --d",
+        "purpose": "Hero entrance."
+      },
+      {
+        "name": "row-in",
+        "value": "420ms ease-out, from opacity 0 and translateY(-8px)",
+        "purpose": "Signup success panel replacing the form."
+      },
+      {
+        "name": "details-open",
+        "value": "block-size 320ms ease-out, opacity 240ms ease",
+        "purpose": "FAQ answers slide open; plus icon rotates 45deg over 200ms."
+      },
+      {
+        "name": "menu-panel",
+        "value": "opacity 200ms ease, transform 360ms ease-out, from translateY(-8px)",
+        "purpose": "Mobile menu sheet; scrim fades over 300ms."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "fade 250ms from opacity 0.25; menu transform removed; smooth scroll off",
+        "purpose": "Fallback under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Green pill for the one primary action.",
+      "html": "<button class=\"ds-btn-primary\">Magsimula nang libre</button>",
+      "css": ".ds-btn-primary { background: var(--color-leaf, #0d6b47); color: #fff; border: none; border-radius: 9999px; padding: 10px 20px; font: 600 14px/20px Figtree, ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms; } .ds-btn-primary:hover { background: var(--color-leaf-dark, #0a5538); } .ds-btn-primary:focus-visible { outline: 2px solid #0d6b47; outline-offset: 2px; }"
+    },
+    {
+      "name": "On-Dark Button",
+      "kind": "button",
+      "refersTo": "button-on-dark",
+      "description": "White pill used on the green closing slab; hover turns mint.",
+      "html": "<div class=\"ds-on-dark\"><button class=\"ds-btn-light\">Magsimula <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button></div>",
+      "css": ".ds-on-dark { background: var(--color-leaf, #0d6b47); padding: 24px; border-radius: 28px; } .ds-btn-light { display: inline-flex; align-items: center; gap: 6px; background: #fff; color: var(--color-ink, #15181a); border: none; border-radius: 9999px; padding: 10px 20px; font: 600 14px/20px Figtree, ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms; } .ds-btn-light:hover { background: var(--color-leaf-wash, #e7f2ec); } .ds-btn-light:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Wash pill for secondary actions such as mobile Mag-log in.",
+      "html": "<button class=\"ds-btn-quiet\">Mag-log in</button>",
+      "css": ".ds-btn-quiet { background: var(--color-wash, #f4f5f2); color: var(--color-ink, #15181a); border: none; border-radius: 9999px; padding: 12px 16px; font: 600 14px/20px Figtree, ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms; } .ds-btn-quiet:hover { background: var(--color-line, #e6e8e6); } .ds-btn-quiet:focus-visible { outline: 2px solid #0d6b47; outline-offset: 2px; }"
+    },
+    {
+      "name": "Phone Signup Field",
+      "kind": "input",
+      "refersTo": "input-phone",
+      "description": "Pill field with +63 prefix and the submit inside; green border on focus, orange border and message on error.",
+      "html": "<form class=\"ds-phone\"><label class=\"ds-phone-label\" for=\"ds-tel\">Mobile number mo</label><div class=\"ds-phone-field\"><span class=\"ds-phone-cc\">+63</span><input id=\"ds-tel\" type=\"tel\" placeholder=\"917 123 4567\"><button type=\"submit\" class=\"ds-phone-btn\">Magsimula <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button></div><p class=\"ds-phone-hint\">Mga 2 minuto lang ang pag-set up.</p></form><form class=\"ds-phone\"><div class=\"ds-phone-field is-error\"><span class=\"ds-phone-cc\">+63</span><input type=\"tel\" value=\"917 12\"><button type=\"submit\" class=\"ds-phone-btn\">Magsimula <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button></div><p class=\"ds-phone-hint is-error\">Ilagay ang 10 numero pagkatapos ng +63, halimbawa 917 123 4567.</p></form>",
+      "css": ".ds-phone { max-width: 28rem; margin-bottom: 16px; font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-phone-label { font-size: 14px; font-weight: 500; color: var(--color-body, #545b60); } .ds-phone-field { margin-top: 8px; display: flex; align-items: center; gap: 8px; border: 2px solid rgba(21,24,26,0.15); background: #fff; border-radius: 9999px; padding: 6px 6px 6px 20px; transition: border-color 150ms; } .ds-phone-field:focus-within { border-color: var(--color-leaf, #0d6b47); } .ds-phone-field.is-error { border-color: var(--color-utang, #b8460b); } .ds-phone-cc { font-size: 15px; font-weight: 600; color: var(--color-faint, #646b70); font-variant-numeric: tabular-nums; } .ds-phone-field input { flex: 1; min-width: 0; border: none; background: transparent; font: 400 15px Figtree, ui-sans-serif, system-ui, sans-serif; color: var(--color-ink, #15181a); outline: none; caret-color: #0d6b47; font-variant-numeric: tabular-nums; } .ds-phone-field input::placeholder { color: var(--color-faint, #646b70); } .ds-phone-btn { display: inline-flex; align-items: center; gap: 6px; background: var(--color-leaf, #0d6b47); color: #fff; border: none; border-radius: 9999px; padding: 10px 20px; font: 600 14px/20px Figtree, ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms; } .ds-phone-btn:hover { background: var(--color-leaf-dark, #0a5538); } .ds-phone-btn:focus-visible { outline: 2px solid #0d6b47; outline-offset: 2px; } .ds-phone-hint { margin: 8px 0 0; min-height: 20px; font-size: 14px; color: var(--color-faint, #646b70); } .ds-phone-hint.is-error { color: var(--color-utang, #b8460b); }"
+    },
+    {
+      "name": "Signup Success",
+      "kind": "custom",
+      "refersTo": "signup-success",
+      "description": "Mint panel that replaces the form once a number is accepted.",
+      "html": "<div class=\"ds-success\" role=\"status\"><span class=\"ds-success-dot\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></span><p><strong>Nakalista ka na.</strong> Kokontakin namin ang <strong class=\"ds-num\">+63 917 123 4567</strong> kapag handa nang i-set up ang tindahan mo.</p></div>",
+      "css": ".ds-success { display: flex; align-items: flex-start; gap: 12px; max-width: 28rem; background: var(--color-leaf-wash, #e7f2ec); color: var(--color-ink, #15181a); border-radius: 16px; padding: 16px 20px; font: 400 14px/1.625 Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-success p { margin: 0; } .ds-success-dot { flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 9999px; background: var(--color-leaf, #0d6b47); color: #fff; } .ds-num { font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky frosted bar: tally logo, pill links that gain wash on hover, log in, green start pill.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-logo\"><svg width=\"26\" height=\"22\" viewBox=\"0 0 26 22\" fill=\"none\" stroke-linecap=\"round\" aria-hidden=\"true\"><line x1=\"3\" y1=\"3\" x2=\"3\" y2=\"19\" stroke=\"#15181a\" stroke-width=\"2.6\"/><line x1=\"8\" y1=\"3\" x2=\"8\" y2=\"19\" stroke=\"#15181a\" stroke-width=\"2.6\"/><line x1=\"13\" y1=\"3\" x2=\"13\" y2=\"19\" stroke=\"#15181a\" stroke-width=\"2.6\"/><line x1=\"18\" y1=\"3\" x2=\"18\" y2=\"19\" stroke=\"#15181a\" stroke-width=\"2.6\"/><line x1=\"1\" y1=\"16\" x2=\"23\" y2=\"5\" stroke=\"#0d6b47\" stroke-width=\"2.6\"/></svg>SariTally</span><div class=\"ds-nav-links\"><a href=\"#\" class=\"ds-nav-link\">Kuwaderno vs. app</a><a href=\"#\" class=\"ds-nav-link\">Presyo</a><a href=\"#\" class=\"ds-nav-link\">Mga tanong</a><a href=\"#\" class=\"ds-nav-login\">Mag-log in</a><a href=\"#\" class=\"ds-nav-cta\">Magsimula nang libre</a></div></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px; background: rgba(255,255,255,0.92); backdrop-filter: blur(4px); border-bottom: 1px solid var(--color-line, #e6e8e6); font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-nav-logo { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.025em; color: var(--color-ink, #15181a); } .ds-nav-links { display: flex; align-items: center; gap: 4px; } .ds-nav-link, .ds-nav-login { border-radius: 9999px; padding: 8px 14px; font-size: 14px; font-weight: 500; color: var(--color-body, #545b60); text-decoration: none; transition: background-color 150ms, color 150ms; } .ds-nav-login { margin-left: 12px; font-weight: 600; color: var(--color-ink, #15181a); } .ds-nav-link:hover, .ds-nav-login:hover { background: var(--color-wash, #f4f5f2); color: var(--color-ink, #15181a); } .ds-nav-cta { border-radius: 9999px; padding: 10px 20px; background: var(--color-leaf, #0d6b47); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 150ms; } .ds-nav-cta:hover { background: var(--color-leaf-dark, #0a5538); } .ds-nav a:focus-visible { outline: 2px solid #0d6b47; outline-offset: 2px; }"
+    },
+    {
+      "name": "Comparison Table",
+      "kind": "custom",
+      "description": "Hairline-ruled table on the wash band; SariTally column head in green. No outer box.",
+      "html": "<div class=\"ds-compare\"><table><thead><tr><th>Kapag kailangan mong malaman</th><th>Sa kuwaderno</th><th class=\"ds-us\">Sa SariTally</th></tr></thead><tbody><tr><th scope=\"row\">Sino ang may pinakamalaking utang?</th><td>Isa-isahin ang bawat pahina at i-total bawat pangalan.</td><td class=\"ds-app\">Isang listahan, nakaayos mula pinakamalaki.</td></tr><tr><th scope=\"row\">Nagbayad na ba siya noong isang linggo?</th><td>Sana naisulat mo, at sa tamang pahina pa.</td><td class=\"ds-app\">Bawat bayad ay naka-save kasama ang petsa at oras.</td></tr></tbody></table></div>",
+      "css": ".ds-compare { background: var(--color-wash, #f4f5f2); padding: 24px; font: 400 16px/1.625 Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-compare table { width: 100%; border-collapse: collapse; text-align: left; border-top: 1px solid rgba(21,24,26,0.15); border-bottom: 1px solid rgba(21,24,26,0.15); } .ds-compare thead th { padding: 16px 24px 16px 0; font-size: 14px; font-weight: 600; color: var(--color-faint, #646b70); border-bottom: 1px solid rgba(21,24,26,0.15); } .ds-compare thead th.ds-us { color: var(--color-leaf, #0d6b47); } .ds-compare tbody tr + tr { border-top: 1px solid rgba(21,24,26,0.10); } .ds-compare tbody th { padding: 20px 24px 20px 0; font-weight: 600; color: var(--color-ink, #15181a); vertical-align: top; } .ds-compare td { padding: 20px 24px; color: var(--color-body, #545b60); vertical-align: top; } .ds-compare td.ds-app { color: var(--color-ink, #15181a); }"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "description": "Hairline-ruled disclosure; plus icon rotates to a cross when open.",
+      "html": "<div class=\"ds-faq\"><details open><summary>Gagana ba kahit walang load o signal?<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></summary><p>Oo. Puwede kang maglista ng utang, bayad, at benta kahit offline. Kusang magsi-sync ang lahat kapag may signal na ulit ang phone mo.</p></details></div>",
+      "css": ".ds-faq { border-top: 1px solid var(--color-line, #e6e8e6); border-bottom: 1px solid var(--color-line, #e6e8e6); font-family: Figtree, ui-sans-serif, system-ui, sans-serif; } .ds-faq details + details { border-top: 1px solid var(--color-line, #e6e8e6); } .ds-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 0; list-style: none; cursor: pointer; font-size: 17px; font-weight: 600; color: var(--color-ink, #15181a); } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary svg { flex-shrink: 0; color: var(--color-faint, #646b70); transition: transform 200ms; } .ds-faq details[open] summary svg { transform: rotate(45deg); } .ds-faq summary:focus-visible { outline: 2px solid #0d6b47; outline-offset: 2px; } .ds-faq p { margin: 0; padding-bottom: 20px; max-width: 42rem; line-height: 1.625; color: var(--color-body, #545b60); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Store Notebook, Added Up",
+    "overview": "**Creative North Star: \"The Store Notebook, Added Up\"**\n\nSariTally plays the category standard straight: a white page, near-black ink, one bottle-green voice, and type doing almost all of the work. The hero is a single column: an extra-bold headline at poster scale, a short lead, and the mobile-number form, with nothing beside it competing for the eye. Below it, structure comes from hairline rules, real tables and definition lists, and generous whitespace, never from boxes.\n\nDensity is low throughout. Sections breathe on an 80 to 112px vertical rhythm inside a 72rem container, and most split into an asymmetric heading-plus-content grid on wide screens. Color is semantic before it is decorative: green means act (and marks the one word the headline wants remembered), and the only other hue, burnt orange, appears only when a signup entry is wrong. Rhythm down the page comes from three tonal grounds, wash, ink, and a rounded green slab, rather than from cards.\n\nMotion is brief and quiet: the hero settles in, the FAQ answers slide open, the mobile menu drops into place, and the signup confirmation slides in. Every motion has a reduced-motion fallback.",
+    "keyCharacteristics": [
+      "White ground, near-black ink, one green accent; orange only for form errors.",
+      "Figtree throughout, extra-bold and tightly tracked at display size; tabular figures on every peso, phone number, and count.",
+      "Hairline dividers and fully rounded pills; no content cards.",
+      "Three tonal grounds carry the rhythm: a wash band for the comparison table, an ink band for pricing, a rounded green slab to close.",
+      "Copy is Tagalog, so line lengths and headline wraps must hold up for longer words."
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "Bottle green is the only accent. There is no secondary brand color, no gradient, and no tinted ground other than wash, ink, and the closing green slab.",
+        "section": "colors"
+      },
+      {
+        "name": "The Orange Means Wrong Rule",
+        "body": "Burnt orange is reserved for error states. It never decorates, highlights, or marks a section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Every peso amount, phone number, and count uses tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight Ladder Rule",
+        "body": "Hierarchy comes from weight and size steps (800, 700, 600, 500, 400) in one family. No second typeface, no all-caps labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Content never casts a shadow. Depth is reserved for transient overlays.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Bottle Green for actions, the one highlighted headline word, and SariTally's side of a comparison.",
+      "Do reserve Burnt Orange for error states.",
+      "Do set every peso, phone number, and count in tabular figures.",
+      "Do structure content with hairline rules and section padding of 80px / 112px.",
+      "Do make every interactive control a full pill, and use 16 to 28px corners only for real containers.",
+      "Do use one extra-bold Figtree headline per page at display size, tracked -0.035em to -0.04em, with balanced wrapping so long Tagalog words break cleanly.",
+      "Do label sample prices, store names, and reviews as placeholders in visible text.",
+      "Do give every animation a reduced-motion fallback (a 250ms fade from 0.25 opacity, or no transform)."
+    ],
+    "donts": [
+      "Don't wrap sections or features in bordered or shadowed cards; the comparison is a hairline table, the features a ruled definition list.",
+      "Don't introduce a second accent hue, gradients, or tinted grounds beyond wash, ink, and the closing green slab.",
+      "Don't use orange decoratively, for emphasis, or for anything that is not an error.",
+      "Don't add a second typeface or uppercase tracked labels.",
+      "Don't put a shadow on anything that is not a transient overlay."
+    ]
+  }
+}
